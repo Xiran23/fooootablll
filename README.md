@@ -2,15 +2,17 @@
 ⚽ Football Highlights Generator via Commentary Analysis
 
 📌 Overview
-landing page
+
 <img width="463" height="427" alt="image" src="https://github.com/user-attachments/assets/19b55924-431f-4ca4-8e37-74441142ad6c" />
 
-<img width="513" height="242" alt="image" src="https://github.com/user-attachments/assets/4c62c0c2-d70c-43e7-aea5-51edd19defbc" />
-<img width="657" height="602" alt="image" src="https://github.com/user-attachments/assets/b19c2ad8-2a6f-4b2c-a27e-844cce6400e5" />
+
 
 FOOTECH is an AI-powered system that automatically generates football highlight reels by analyzing match commentary audio.
 
 By combining audio pitch spikes with semantic understanding of commentary, FOOTECH detects key match events like goals and converts full match footage into concise highlight videos 🎬
+
+<img width="513" height="242" alt="image" src="https://github.com/user-attachments/assets/4c62c0c2-d70c-43e7-aea5-51edd19defbc" />
+<img width="657" height="602" alt="image" src="https://github.com/user-attachments/assets/b19c2ad8-2a6f-4b2c-a27e-844cce6400e5" />
 
 🚀 Features
 🎥 Upload full football match videos
@@ -58,7 +60,7 @@ Make sure you have:
 📦 Required Python libraries
 🚀 Installation
 1️⃣ Clone Repository
-git clone https://github.com/yourusername/FOOTECH--Football-Highlights-Generator-via-Commentary-Analysis.git
+
 cd FOOTECH
 2️⃣ Install Dependencies
 pip install -r requirements.txt
@@ -95,16 +97,8 @@ FOOTECH aims to automate sports video editing by intelligently detecting key mat
 ⚡ Real-time processing
 📸 Image Assets You Should Add
 
-Put these inside docs/images/:
 
-banner.png → Project banner (wide image)
-architecture.png → System architecture diagram
-pipeline.png → Workflow pipeline
-ui.png → App screenshot
-output.png → Highlight output example
-🎨 Optional: Banner Idea (You Can Create Easily)
 
-Text on banner:
 
 FOOTECH
 AI-Powered Football Highlight Generator ⚽
